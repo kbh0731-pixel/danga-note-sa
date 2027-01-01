@@ -1,9 +1,10 @@
 /* Unit Price Note service worker — static shell + data cache */
-var CACHE = "unit-price-note-sea-v1";
+var CACHE = "unit-price-note-sea-v2";
 var ASSETS = [
   "./",
   "index.html",
   "style.css",
+  "calc.js",
   "app.js",
   "data/items.json",
   "manifest.webmanifest",

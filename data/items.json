@@ -3,8 +3,8 @@
   "service_name": "Unit Price Note",
   "subtitle": "Compare the price per unit — per tablet, per 100 g, per sheet — before you buy.",
   "region": "Southeast Asia (SG · MY · PH · ID · TH)",
-  "updated_at": "2027-01-01T23:40:00+09:00",
-  "updated_label": "2027-01-01 23:25 KST",
+  "updated_at": "2027-01-02T03:45:00+09:00",
+  "updated_label": "2027-01-02 03:30 KST",
   "pr_notice": "Ad / Affiliate disclosure: Unit Price Note is a comparison page that plans to carry ads and affiliate links (PR).",
   "widget_title": "PR · Official search widget: coming soon",
   "widget_sub": "For now, press “Copy name to search” on any item and paste the name into iHerb or AliExpress search.",
@@ -12,10 +12,10 @@
   "affiliate_status": "Affiliate links coming soon",
   "affiliate_note": "Affiliate links coming soon. We are not an affiliate of iHerb or AliExpress yet, so there are no shopping links here. The links under “Details” point to the public pages where we read the prices (iHerb product pages, AliExpress search results).",
   "disclosure": "Ad / Affiliate disclosure: Unit Price Note is reader-supported. We plan to earn a commission from qualifying purchases through affiliate programmes (iHerb, AliExpress Portals) and from display ads. How we rank is not for sale: an item is shown as cheaper only when the unit price we recorded was lower. Affiliate links coming soon.",
-  "price_rule": "How the unit price is worked out: listed item price ÷ pack size (per tablet or capsule, per 100 g or 100 ml, per 10 ml, per sheet, per brush, per ball, per lid). Shipping is not included — iHerb shows free shipping over US$25 and AliExpress shipping and thresholds vary by destination, so delivery is shown separately at checkout. Local-currency figures are indicative conversions of the USD price at mid-market rates on 2027-01-01; your card is charged in the store's currency.",
+  "price_rule": "How the unit price is worked out: listed item price ÷ pack size (per tablet or capsule, per 100 g or 100 ml, per 10 ml, per sheet, per brush, per ball, per lid, per bag, per cloth, per head). Shipping is not included — iHerb shows free shipping over US$25 and AliExpress shipping and thresholds vary by destination, so delivery is shown separately at checkout. Local-currency figures are indicative conversions of the USD price at mid-market rates on 2027-01-01; your card is charged in the store's currency.",
   "basis_rule": "What is compared: one confirmed listing from each store for the same item. When both stores sell the same brand we match the brand; when the brands differ, the comparison is on the labelled amount only (for example 1,000 mg of vitamin C per capsule) and the Details say so. Items confirmed on one store only are marked “iHerb only” or “AliExpress only” and are never counted as cheaper.",
-  "disclaimer": "Prices were read on 2027-01-01 (KST) and are a snapshot. Prices, pack sizes, promotions and stock change often. Check the store page before you buy. This page shows which listing was cheaper per unit at the time we checked; it does not promise that a price is the lowest anywhere.",
-  "sources": "Where the prices come from: iHerb product and search pages (iherb.com, USD) and AliExpress search results (aliexpress.com, USD), read on 2027-01-01 KST. Exchange rates: exchangerate-api.com mid-market rates, 2027-01-01.",
+  "disclaimer": "Prices were read on 2027-01-01 and 2027-01-02 (KST) and are a snapshot. Prices, pack sizes, promotions and stock change often. Check the store page before you buy. This page shows which listing was cheaper per unit at the time we checked; it does not promise that a price is the lowest anywhere.",
+  "sources": "Where the prices come from: iHerb product and search pages (iherb.com, USD) and AliExpress search results (aliexpress.com, USD), read on 2027-01-01 and 2027-01-02 KST. Exchange rates: exchangerate-api.com mid-market rates, 2027-01-01.",
   "image_notice": "Product images are illustrations made for this page. They are not photos of the listings, and brands or packaging may differ.",
   "footer_note": "This page is published in English for shoppers in Southeast Asia. It is not affiliated with or endorsed by iHerb, AliExpress or any brand named here.",
   "lang": "en",
@@ -510,6 +510,260 @@
      "search_url": "https://www.aliexpress.com/w/wholesale-silicone-stretch-lids.html",
      "checked_at": "2027-01-01 23:25 KST",
      "note": "Price shown on the AliExpress search card in USD on 2027-01-01. A second 6-piece set on the same page was $3.69 (3 sold); the $2.59 set was used."
+    }
+   }
+  },
+  {
+   "id": "biotin-5000",
+   "category": "vitamins",
+   "image": "images/biotin.webp",
+   "title": "Biotin, 5,000 mcg (per capsule / softgel)",
+   "short": "Biotin 5,000 mcg",
+   "unit_label": "per capsule / softgel",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "Both listings state 5,000 mcg of biotin per capsule or softgel. The iHerb pick is NOW Foods (a US brand, 120 veg capsules); the AliExpress pick is a different brand (Bushaid, 60 softgels), so the match is on the labelled 5,000 mcg of biotin per capsule/softgel — not on the brand. Biotin is not a treatment for hair loss; ask a pharmacist what suits you.",
+   "offers": {
+    "iherb": {
+     "name": "NOW Foods, Biotin, 5,000 mcg, 120 Veg Capsules",
+     "pack": "120 veg capsules",
+     "amount": 120,
+     "price_usd": 10.37,
+     "url": "https://www.iherb.com/pr/now-foods-biotin-5-000-mcg-120-veg-capsules/3319",
+     "search_url": null,
+     "checked_at": "2027-01-02 03:20 KST",
+     "note": "iHerb listed US$10.37 in stock and showed $0.08 per serving (1 veg capsule). Subscription price ($9.85) and cart offers are not used."
+    },
+    "aliexpress": {
+     "name": "Bushaid Biotin 5000mcg Softgels Hair Skin Nails Vitamin B7 Keratin Support Energy Non-GMO Gluten Free 60 Softgels 60 Day",
+     "pack": "60 softgels",
+     "amount": 60,
+     "price_usd": 16.95,
+     "url": "https://www.aliexpress.com/item/3256812510979308.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-biotin-5000mcg.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-02; free shipping flagged; 3 sold and no reviews yet at check time. A different brand from the iHerb pick — matched on 5,000 mcg of biotin per softgel."
+    }
+   }
+  },
+  {
+   "id": "collagen-peptides",
+   "category": "vitamins",
+   "image": "images/collagen.webp",
+   "title": "Collagen Peptides Powder, unflavored (per 100 g)",
+   "short": "Collagen Peptides Powder",
+   "unit_label": "per 100 g",
+   "unit_base": "weight",
+   "unit_size": 100,
+   "unit_note": "Both are unflavored hydrolysed collagen peptides powder. The iHerb pick (California Gold Nutrition, Type I & III, bovine) is 460 g; the AliExpress listing is a grass-fed bovine collagen peptides powder, 567 g. Different brands, so they are compared per 100 g of powder only. Serving sizes differ: the iHerb jar lists a 10 g serving (2 scoops, 46 servings per jar); check the scoop size on the AliExpress label.",
+   "offers": {
+    "iherb": {
+     "name": "California Gold Nutrition, Hydrolyzed Collagen Peptides, Type I & III, Unflavored, 1.01 lb (460 g)",
+     "pack": "460 g",
+     "amount": 460,
+     "price_usd": 22.13,
+     "url": "https://www.iherb.com/pr/california-gold-nutrition-hydrolyzed-collagen-peptides-type-i-iii-unflavored-1-01-lb-460-g/101718",
+     "search_url": null,
+     "checked_at": "2027-01-02 03:20 KST",
+     "note": "iHerb listed US$22.13 in stock and showed $0.48 per serving (2 scoops, 10 g; 46 servings per jar). Quality Pick badge on iHerb at check time. Subscription price ($21.02) not used."
+    },
+    "aliexpress": {
+     "name": "Grass Fed Bovine Collagen Peptides Powder 567g Hydrolyzed Collagen Protein Unflavored for Hair Skin Nails Daily Beauty Support",
+     "pack": "567 g",
+     "amount": 567,
+     "price_usd": 38.59,
+     "url": "https://www.aliexpress.com/item/3256813299418147.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-collagen-peptides-powder.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-02; free shipping flagged; 3 sold and no reviews yet at check time. A different brand from the iHerb pick — matched on unflavored hydrolysed collagen peptides per 100 g."
+    }
+   }
+  },
+  {
+   "id": "zinc-50mg",
+   "category": "vitamins",
+   "image": "images/zinc.webp",
+   "title": "Zinc, 50 mg (per tablet)",
+   "short": "Zinc 50 mg",
+   "unit_label": "per tablet",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "Both listings state 50 mg of zinc per tablet. The iHerb pick is NOW Foods, 250 tablets; the AliExpress pick is a different brand, 100 tablets. The AliExpress card does not name the zinc form (for example gluconate or citrate) — check the label. Supplements are not medicines; ask a pharmacist about the right amount for you.",
+   "offers": {
+    "iherb": {
+     "name": "NOW Foods, Zinc, 50 mg, 250 Tablets",
+     "pack": "250 tablets",
+     "amount": 250,
+     "price_usd": 9.91,
+     "url": "https://www.iherb.com/pr/now-foods-zinc-50-mg-250-tablets/883",
+     "search_url": null,
+     "checked_at": "2027-01-02 03:20 KST",
+     "note": "iHerb listed US$9.91 in stock and showed $0.04 per serving (1 tablet). Subscription price ($9.41) not used."
+    },
+    "aliexpress": {
+     "name": "Zinc Tablets, Support Immune Function, Antioxidant Defense & Maintain Heart Bone Muscle Condition, Zinc 50mg 100 Tablets",
+     "pack": "100 tablets",
+     "amount": 100,
+     "price_usd": 15.73,
+     "url": "https://www.aliexpress.com/item/3256813076799135.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-zinc-50mg-tablets.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-02; 6 sold, 5★ (6 reviews). A different brand from the iHerb pick — matched on 50 mg of zinc per tablet."
+    }
+   }
+  },
+  {
+   "id": "aloe-vera-gel",
+   "category": "skincare",
+   "image": "images/aloe-vera-gel.webp",
+   "title": "Aloe Vera Gel, 99% (per 100 g / 100 ml)",
+   "short": "Aloe Vera Gel 99%",
+   "unit_label": "per 100 g / 100 ml",
+   "unit_base": "weight",
+   "unit_size": 100,
+   "unit_note": "Both are 99% aloe vera gels for face, skin and hair. The iHerb pick is Lily of the Desert 99% Aloe Vera Gelly (454 g); the AliExpress listing is an unbranded 300 g 99% aloe vera gel. Different brands, so they are compared per 100 g as labelled. Aloe gels are close to water density, so per 100 g and per 100 ml are roughly like-for-like.",
+   "offers": {
+    "iherb": {
+     "name": "Lily of the Desert, 99% Aloe Vera Gelly, Soothing Moisturizer, 16 oz (454 g)",
+     "pack": "454 g",
+     "amount": 454,
+     "price_usd": 14.99,
+     "url": "https://www.iherb.com/pr/lily-of-the-desert-99-aloe-vera-gelly-soothing-moisturizer-16-oz-454-g/127082",
+     "search_url": null,
+     "checked_at": "2027-01-02 03:20 KST",
+     "note": "iHerb listed US$14.99 in stock and showed $0.94/oz. Subscription price ($14.24) not used."
+    },
+    "aliexpress": {
+     "name": "Pure Aloe Vera Gel (300G) - 99% Natural for Face, Hair & Body, Sunburn Relief & Hydration, Non-Sticky",
+     "pack": "300 g",
+     "amount": 300,
+     "price_usd": 8.25,
+     "url": "https://www.aliexpress.com/item/3256808657626405.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-aloe-vera-gel-99.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-02; 183 sold, 4.9★ (24 reviews). The card also showed $7.85 each for 2+ pieces — not used."
+    }
+   }
+  },
+  {
+   "id": "silicone-food-bag",
+   "category": "home",
+   "image": "images/silicone-food-bag.webp",
+   "title": "Reusable Silicone Food Bag, sandwich size (per bag)",
+   "short": "Reusable Silicone Food Bag",
+   "unit_label": "per bag",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "The iHerb pick is one Stasher sandwich-size bag (15 fl oz / 450 ml, platinum silicone); the AliExpress listing is a 10-piece pack of reusable silicone freezer bags of mixed sizes. Compared per bag only — check the sizes in the AliExpress pack before choosing.",
+   "offers": {
+    "iherb": {
+     "name": "Stasher, Reusable Silicone Food Bag, Sandwich Size, Aqua, 15 fl oz (450 ml)",
+     "pack": "1 bag (450 ml)",
+     "amount": 1,
+     "price_usd": 8.01,
+     "url": "https://www.iherb.com/pr/stasher-reusable-silicone-food-bag-sandwich-size-aqua-15-fl-oz-450-ml/85813",
+     "search_url": null,
+     "checked_at": "2027-01-02 03:20 KST",
+     "note": "iHerb showed the bag at US$8.01 (38% off the US$12.99 list price) as a Deal on 2027-01-02. The price compared is the deal price; the list price is US$12.99 per bag. Subscription prices not used."
+    },
+    "aliexpress": {
+     "name": "10 Pack Dishwasher Safe Reusable Bags Silicone, Leakproof Reusable Freezer Bags, BPA Free Food Storage Bags",
+     "pack": "10 bags",
+     "amount": 10,
+     "price_usd": 8.99,
+     "url": "https://www.aliexpress.com/item/3256810437701005.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-silicone-food-storage-bag-reusable.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-02; 53 sold, 4.7★ (7 reviews). The card also showed $8.55 each for 2+ packs — not used."
+    }
+   }
+  },
+  {
+   "id": "sponge-cloths",
+   "category": "home",
+   "image": "images/sponge-cloths.webp",
+   "title": "Swedish Sponge Cloths (per cloth)",
+   "short": "Swedish Sponge Cloths",
+   "unit_label": "per cloth",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "Both are reusable cellulose sponge cloths for the kitchen. The iHerb pack is If You Care (5 cloths, 20 × 17 cm, 70% cellulose and 30% cotton); the AliExpress listing is a 10-piece pack of cellulose wood-pulp Swedish dishcloths. Different brands and sizes, so they are compared per cloth only.",
+   "offers": {
+    "iherb": {
+     "name": "If You Care, Reusable Sponge Cloths, 5 Cloths, 8\" x 6.75\" (20 cm x 17 cm) Each",
+     "pack": "5 cloths",
+     "amount": 5,
+     "price_usd": 5.85,
+     "url": "https://www.iherb.com/pr/if-you-care-reusable-sponge-cloths-5-cloths-8-x-6-75-20-cm-x-17-cm-each/104947",
+     "search_url": null,
+     "checked_at": "2027-01-02 03:20 KST",
+     "note": "iHerb listed US$5.85 in stock and showed $1.17/count. Subscription price ($5.56) not used."
+    },
+    "aliexpress": {
+     "name": "10Pc Dishcloth Magic Cleaning Cloth Kitchen Absorbent Rag Towel Cellulose Swedish Dishcloth Wood Pulp Sponge Reusable Dish Cloth",
+     "pack": "10 cloths",
+     "amount": 10,
+     "price_usd": 9.19,
+     "url": "https://www.aliexpress.com/item/3256806199480349.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-swedish-dishcloth-sponge-cloth.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-02; 116 sold, 4.8★ (28 reviews). The card named a 10-piece option."
+    }
+   }
+  },
+  {
+   "id": "toothbrush-heads",
+   "category": "home",
+   "image": "images/toothbrush-heads.webp",
+   "title": "Replacement Toothbrush Heads, Oral-B iO compatible (per head)",
+   "short": "Toothbrush Heads (Oral-B iO)",
+   "unit_label": "per head",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "AliExpress only. iHerb stocks toothbrushes (including Oral-B battery brushes) but no Oral-B iO replacement heads when checked on 2027-01-02, and its “Plus Ultra Eco-Friendly Brush Heads” fit a different brush handle and are not comparable — so no iHerb price is shown. The AliExpress card is a 4-pack of replacement heads compatible with Oral-B iO series handles; these are third-party heads, not made by Oral-B.",
+   "offers": {
+    "aliexpress": {
+     "name": "4 8 12 Pack Toothbrushes Head, Compatible with Oral B iO 2/3/4/5/6/7/8/9/10 Series Electric Toothbrush Replacement Brush Heads",
+     "pack": "4 heads",
+     "amount": 4,
+     "price_usd": 4.79,
+     "url": "https://www.aliexpress.com/item/3256810520470744.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-toothbrush-heads-oral-b-4-pack.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "AliExpress search card, USD, 2027-01-02: $4.79 with a “4 pcs, $1.2/pc” label; 8K+ sold, 4.9★ (804 reviews). The listing also offers 8- and 12-packs — the 4-pack price is the one compared."
+    }
+   }
+  },
+  {
+   "id": "rose-water-toner",
+   "category": "skincare",
+   "image": "images/rose-water.webp",
+   "title": "Rose Water Facial Toner (per 100 ml)",
+   "short": "Rose Water Facial Toner",
+   "unit_label": "per 100 ml",
+   "unit_base": "volume",
+   "unit_size": 100,
+   "unit_note": "Both are rose water facial toners made with damask rose. The iHerb pick is Heritage Store Rosewater Refreshing Facial Splash (237 ml, a simple rose water for all skin types); the AliExpress listing is a 400 ml damask rose hydrosol toner. Different brands and formulas, so they are compared per 100 ml only — read the ingredient list if your skin is sensitive.",
+   "offers": {
+    "iherb": {
+     "name": "Heritage Store, Rosewater Refreshing Facial Splash, 8 fl oz (237 ml)",
+     "pack": "237 ml",
+     "amount": 237,
+     "price_usd": 11.53,
+     "url": "https://www.iherb.com/pr/heritage-store-rosewater-refreshing-facial-splash-8-fl-oz-237-ml/55685",
+     "search_url": null,
+     "checked_at": "2027-01-02 03:20 KST",
+     "note": "iHerb listed US$11.53 in stock and showed $1.44/fl oz. Subscription price ($10.95) not used."
+    },
+    "aliexpress": {
+     "name": "Rose Water Facial Toner 400ml Rose Water Damask Rose Hydrosol Brighten Skin Tone Rose Hydrosol Facial Toner Organic Rose Petals Essence Essential Oil",
+     "pack": "400 ml",
+     "amount": 400,
+     "price_usd": 14.98,
+     "url": "https://www.aliexpress.com/item/3256806929765531.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-rose-water-facial-toner.html",
+     "checked_at": "2027-01-02 03:30 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-02; 27 sold and no reviews yet at check time. The card did not name a brand."
     }
    }
   }

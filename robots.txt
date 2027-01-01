@@ -1,4 +1,23 @@
 User-agent: *
 Allow: /
 
+# AI search / assistant crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://kbh0731-pixel.github.io/danga-note-sa/sitemap.xml

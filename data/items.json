@@ -68,7 +68,10 @@
   "unit_price_word": "per unit",
   "approx_prefix": "≈",
   "not_counted": "Not counted as cheaper (one store only)",
-  "compare_line": "Both stores confirmed"
+  "compare_line": "Both stores confirmed",
+  "stale_badge": "Price check needed",
+  "stale_hint": "The last price check was 7 or more days ago. Confirm the current price before buying.",
+  "micro_sources": "Sources: iHerb · AliExpress"
  },
  "categories": [
   {

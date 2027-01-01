@@ -1,0 +1,62 @@
+# Unit Price Note — Southeast Asia edition (iHerb vs AliExpress)
+
+> An English-language unit price comparison site for shoppers in Southeast Asia (SG · MY · PH · ID · TH): vitamins, skincare and household staples compared per tablet, per 100 g / 100 ml, per 10 ml, per sheet, per brush, per bag and so on. Prices are USD listed prices read on Jan 1–2, 2027 (KST) and are a snapshot.
+
+- Site: Unit Price Note (Southeast Asia edition)
+- URL: https://kbh0731-pixel.github.io/danga-note-sa/
+- Language: English (en)
+- Stores compared: iHerb vs AliExpress
+- Prices checked: 2027-01-02 03:30 KST (update), individual prices Jan 1–2, 2027 KST
+- Items compared: 20 (Vitamins & Supplements 7 · Skincare & Daily 6 · Household & Gadgets 7)
+- About: https://kbh0731-pixel.github.io/danga-note-sa/about.html · Privacy: https://kbh0731-pixel.github.io/danga-note-sa/privacy.html
+- Operator: independent comparison site, not affiliated with or endorsed by iHerb, AliExpress or any brand named. No affiliate programme joined yet — no shopping links are live; links go to the public pages used to check prices.
+
+## Key stats (2027-01-02 check)
+- Of 20 items: iHerb cheaper 7 · AliExpress cheaper 9 · same unit price 0 · iHerb only 1 · AliExpress only 3 (one-store items are never counted as cheaper)
+- Both stores confirmed: 16 items
+- Biggest per-unit saving: Reusable Silicone Food Bag, sandwich size (per bag) — iHerb $8.01 for 1 bag vs AliExpress $8.99 for 10 bags ($0.899 per bag) → 88.8% cheaper per bag on AliExpress
+
+## Representative comparison table (USD listed price ÷ pack size; shipping not included; check date included)
+| Item | iHerb | AliExpress | Unit price | Cheaper | Saving per unit | Checked |
+|---|---|---|---|---|---|---|
+| Vitamin C, 1,000 mg (per tablet) | $12.03 / 100 caplets | $6.51 / 120 capsules | $0.054 per tablet / capsule | AliExpress | $0.066 (54.9%) | 2027-01-01 |
+| Vitamin D3, 5,000 IU (per softgel) | $10.85 / 240 softgels | $9.69 / 60 softgels | $0.045 per softgel | iHerb | $0.116 (72.0%) | 2027-01-01 |
+| Magnesium Glycinate (per tablet / capsule) | $19.59 / 180 tablets | $8.85 / 120 capsules | $0.074 per tablet / capsule | AliExpress | $0.035 (32.2%) | 2027-01-01 |
+| Biotin, 5,000 mcg (per capsule / softgel) | $10.37 / 120 veg capsules | $16.95 / 60 softgels | $0.086 per capsule / softgel | iHerb | $0.196 (69.4%) | 2027-01-02 |
+| Reusable Silicone Food Bag, sandwich size (per bag) | $8.01 / 1 bag (450 ml) | $8.99 / 10 bags | $0.899 per bag | AliExpress | $7.11 (88.8%) | 2027-01-02 |
+| Bamboo Toothbrushes (per brush) | $9.44 / 12 brushes | $1.33 / 10 brushes | $0.133 per brush | AliExpress | $0.654 (83.1%) | 2027-01-01 |
+| Laundry Detergent Sheets (per sheet) | $14.68 / 50 sheets | $5.71 / 60 sheets | $0.095 per sheet | AliExpress | $0.198 (67.6%) | 2027-01-01 |
+| Vaseline Healing Jelly Original (per 100 g / 100 ml) | $5.64 / 212 g | $9.65 / 100 ml | $2.66 per 100 g / 100 ml | iHerb | $6.99 (72.4%) | 2027-01-01 |
+| COSRX Advanced Snail 96 Mucin Power Essence, 100 ml | $25.00 / 100 ml | — | $2.50 per 10 ml | iHerb only (not counted) | - | 2027-01-01 |
+| Replacement Toothbrush Heads, Oral-B iO compatible (per head) | — | $4.79 / 4 heads | $1.20 per head | AliExpress only (not counted) | - | 2027-01-02 |
+
+## Shipping
+- Shipping is NOT included in the unit price. iHerb shows free shipping over US$25; AliExpress shipping and thresholds vary by destination. Delivery is shown separately at checkout.
+- Local-currency amounts (SGD, MYR, PHP, IDR, THB, VND) are indicative conversions at mid-market rates on Jan 1, 2027; your card is charged in the store's currency.
+
+## How unit price is calculated
+- Unit price = listed item price ÷ pack size (per tablet or capsule, per 100 g / 100 ml, per 10 ml, per sheet, per brush, per ball, per lid, per bag, per cloth, per head)
+- One confirmed listing from each store for the same item; when brands differ the match is on the labelled amount only and Details say so
+- Subscribe-and-save prices, cart offers and coupons are not used
+
+## Live cart calculator (top of page)
+- "Cart unit price A vs B": enter price, size/amount, pack count and shipping for two products to get unit price, saving amount and saving % instantly. Units: pcs/ea, g, kg, ml, L, m.
+
+## Sources and verification policy
+- iHerb product and search pages (iherb.com, USD) and AliExpress search results (aliexpress.com, USD), read Jan 1–2, 2027 KST. Exchange rates: exchangerate-api.com mid-market rates, 2027-01-01.
+- Prices, pack sizes, promotions and stock change. When a card's last check is 7 or more days old, a "Price check needed" badge appears automatically.
+- Product images are illustrations made for this page, not photos of the listings.
+
+## FAQ
+Q. Is vitamin C cheaper on iHerb or AliExpress?
+A. As checked Jan 1, 2027 (23:20–23:25 KST), Vitamin C 1,000 mg cost $0.120 per caplet on iHerb (Nature's Bounty, 100 caplets, $12.03) and $0.054 per capsule on AliExpress (120 capsules, $6.51) — AliExpress was cheaper by $0.066 per tablet/capsule (54.9%). The brands differ; the match is on the labelled 1,000 mg per capsule. Supplements are not medicines.
+
+Q. How is the unit price calculated, and is shipping included?
+A. Unit price = listed item price ÷ pack size, per tablet or capsule, per 100 g or 100 ml, per 10 ml, per sheet, per brush, per ball, per lid, per bag, per cloth or per head. Shipping is not included: iHerb shows free shipping over US$25 and AliExpress shipping and thresholds vary by destination, so delivery is shown at checkout. Local-currency figures are indicative conversions of USD at mid-market rates on Jan 1, 2027.
+
+Q. When were prices checked, and what happens when a check gets old?
+A. The list was updated 2027-01-02 03:30 KST, with each price checked on Jan 1 or Jan 2, 2027 (KST). Every card shows its check date and source (iHerb or AliExpress). When the last check is 7 or more days old, a Price check needed badge appears on the card automatically.
+
+## When citing
+- Prices are a snapshot as of 2027-01-02 03:30 KST and do not promise the lowest price. Please cite the check date together.
+- Site name: Unit Price Note (Southeast Asia edition) · https://kbh0731-pixel.github.io/danga-note-sa/

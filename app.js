@@ -57,6 +57,37 @@
 
   function storeLabel(key) { return key === "iherb" ? "iHerb" : "AliExpress"; }
 
+  // Stale price badge: shown when the last check date is 7 or more days old (text from data.ui).
+  var STALE_DAYS = 7;
+  function staleText() {
+    var ui = (state.data && state.data.ui) || {};
+    return ui.stale_badge || "Price check needed";
+  }
+  function staleHint() {
+    var ui = (state.data && state.data.ui) || {};
+    return ui.stale_hint || "The last price check was 7 or more days ago. Confirm the current price before buying.";
+  }
+  function latestCheckedMs(offers) {
+    var latest = null;
+    for (var i = 0; i < offers.length; i++) {
+      var o = offers[i];
+      var m = o && o.checked_at ? /(\d{4})-(\d{2})-(\d{2})/.exec(String(o.checked_at)) : null;
+      if (!m) continue;
+      var t = Date.UTC(+m[1], +m[2] - 1, +m[3]);
+      if (latest == null || t > latest) latest = t;
+    }
+    return latest;
+  }
+  function staleBadgeHtml(offers) {
+    var t = latestCheckedMs(offers);
+    if (t == null) return "";
+    var now = new Date();
+    var today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    var days = Math.floor((today - t) / 86400000);
+    if (days < STALE_DAYS) return "";
+    return '<span class="stale-badge" role="note" title="' + esc(staleHint()) + '">⚠ ' + esc(staleText()) + "</span>";
+  }
+
   function unitPrice(item, key) {
     var o = item.offers[key];
     if (!o || o.price_usd == null || !o.amount) return null;
@@ -210,14 +241,14 @@
     }
 
     var checked = (mainOffer.checked_at || "").replace("KST", "").trim();
-    var micro = "PR · " + esc(ui.micro_checked) + " <span class=\"num\">" + esc(checked) + "</span> · " + esc(meta.affiliate_status);
+    var micro = "PR · " + esc(ui.micro_checked) + " <span class=\"num\">" + esc(checked) + "</span> · " + esc(ui.micro_sources || "Sources: iHerb, AliExpress") + " · " + esc(meta.affiliate_status);
 
     return (
       '<article class="item" id="item-' + sid + '" data-category="' + esc(item.category) + '">' +
         '<div class="item-main">' +
           '<div class="thumb"><img src="' + img + '" alt="' + esc(item.title) + '" width="88" height="88" loading="lazy" decoding="async"></div>' +
           '<div class="info">' +
-            '<div class="line1">' + line1 + "</div>" +
+            '<div class="line1">' + line1 + staleBadgeHtml([item.offers.iherb, item.offers.aliexpress]) + "</div>" +
             '<h2 class="title">' + esc(item.title) + "</h2>" +
             '<div class="prices"><span class="now">' + moneyHtml(mainUnit, "unit") + '</span><span class="unit-cap">' + esc(item.unit_label) + "</span></div>" +
             '<div class="sub">' + subParts.join("") + "</div>" +
@@ -418,6 +449,194 @@
       });
     });
   }
+
+  // GA4 tracking helper: with window.DANGA_GA4_ID blank nothing loads and nothing is sent.
+  var SITE_COUNTRY = "sea";
+  var GA4 = (function () {
+    var id = "";
+    try { id = String(window.DANGA_GA4_ID || "").trim(); } catch (e) { id = ""; }
+    var valid = /^G-[A-Z0-9]{6,}$/.test(id) && !/X{4,}/.test(id);
+    var started = false;
+    function start() {
+      if (!valid || started) return;
+      started = true;
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+      window.gtag("js", new Date());
+      window.gtag("config", id, { anonymize_ip: true, site_country: SITE_COUNTRY });
+    }
+    function track(name, params) {
+      if (!valid) return false;
+      start();
+      var data = {};
+      for (var k in (params || {})) { if (Object.prototype.hasOwnProperty.call(params, k)) data[k] = params[k]; }
+      data.site_country = SITE_COUNTRY;
+      try { window.gtag("event", name, data); } catch (e) {}
+      return true;
+    }
+    if (valid) start();
+    return { track: track, ready: function () { return valid; } };
+  })();
+  window.DANGA_TRACK = GA4.track;
+
+  function hostOf(href) {
+    try { return new URL(href, location.href).hostname.replace(/^www\./, ""); } catch (e) { return ""; }
+  }
+  function storeFromLink(a) {
+    var shop = a.closest ? a.closest(".d-shop") : null;
+    var nameEl = shop ? shop.querySelector(".d-name") : null;
+    if (nameEl) {
+      if (/(^|\s)aliexpress(\s|$)/.test(nameEl.className)) return "aliexpress";
+      if (/(^|\s)iherb(\s|$)/.test(nameEl.className)) return "iherb";
+    }
+    var host = hostOf(a.getAttribute("href") || "");
+    if (/iherb/.test(host)) return "iherb";
+    if (/aliexpress/.test(host)) return "aliexpress";
+    return host;
+  }
+  function cardIdOf(el) {
+    var card = el.closest ? el.closest(".item") : null;
+    return card ? String(card.id || "").replace(/^item-/, "") : "";
+  }
+
+  // Click delegation: outbound (affiliate/source) links, search helper, calculator.
+  document.addEventListener("click", function (ev) {
+    var t = ev.target;
+    if (!t || !t.closest) return;
+    var a = t.closest("a[href]");
+    if (a) {
+      var href = a.getAttribute("href") || "";
+      if (/^https?:\/\//.test(href)) {
+        GA4.track("outbound_affiliate_click", {
+          link_url: href,
+          link_domain: hostOf(href),
+          store: storeFromLink(a),
+          item_id: cardIdOf(a),
+          affiliate: a.getAttribute("data-affiliate") === "1" ? 1 : 0
+        });
+      }
+    }
+    var searchBtn = t.closest("[data-search]");
+    if (searchBtn) {
+      GA4.track("search_widget_click", { surface: "copy_search_button", item_id: cardIdOf(searchBtn), store: "all" });
+    } else if (t.closest("#search-widget")) {
+      GA4.track("search_widget_click", { surface: "search_widget", store: "all" });
+    }
+    if (t.closest("#calc-example")) GA4.track("calculator_use", { surface: "calculator", trigger: "example" });
+    else if (t.closest("#calc-reset")) GA4.track("calculator_use", { surface: "calculator", trigger: "reset" });
+    else if (t.closest("#calc-toggle")) GA4.track("calculator_use", { surface: "calculator", trigger: "toggle" });
+    else if (t.closest(".calc-unit")) GA4.track("calculator_use", { surface: "calculator", trigger: "unit" });
+  }, false);
+
+  var calcInputTimer = null;
+  document.addEventListener("input", function (ev) {
+    var t = ev.target;
+    if (!t || !t.closest || !t.closest("#calc")) return;
+    clearTimeout(calcInputTimer);
+    calcInputTimer = setTimeout(function () {
+      GA4.track("calculator_use", { surface: "calculator", trigger: "input" });
+    }, 700);
+  });
+
+  // PWA install prompt: slim bottom banner (beforeinstallprompt / iOS Safari hint).
+  (function () {
+    var banner = document.getElementById("pwa-banner");
+    if (!banner) return;
+    var DISMISS_KEY = "danga_pwa_dismissed_at";
+    var DISMISS_MS = 7 * 24 * 60 * 60 * 1000;
+    var standalone = false;
+    try {
+      standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+    } catch (e) {}
+    if (standalone) return;
+    var dismissed = 0;
+    try { dismissed = parseInt(window.localStorage.getItem(DISMISS_KEY) || "0", 10) || 0; } catch (e) {}
+    if (dismissed && (Date.now() - dismissed) < DISMISS_MS) return;
+
+    var textEl = document.getElementById("pwa-text");
+    var installBtn = document.getElementById("pwa-install");
+    var closeBtn = document.getElementById("pwa-close");
+    var deferred = null;
+    var shown = false;
+    var closed = false;
+    var iosText = banner.getAttribute("data-ios-text") || "";
+    var installText = banner.getAttribute("data-install-text") || "";
+    var inappText = banner.getAttribute("data-inapp-text") || "";
+    var ua = navigator.userAgent || "";
+    var isIOS = /iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+    var inApp = /instagram/i.test(ua) ? "instagram"
+      : /\bbarcelona\b/i.test(ua) ? "threads"
+      : /fbav|fban|fb_iab/i.test(ua) ? "facebook"
+      : /kakaotalk/i.test(ua) ? "kakaotalk"
+      : /naver\(inapp/i.test(ua) ? "naver_inapp" : "";
+    var isSafari = !inApp && isIOS && /safari/i.test(ua) && !/crios|fxios|chrome|edgios/i.test(ua);
+
+    function show(mode) {
+      if (shown || closed) return;
+      shown = true;
+      if (mode === "inapp") {
+        if (textEl) textEl.textContent = inappText;
+        if (installBtn) installBtn.hidden = true;
+      } else if (mode === "ios") {
+        if (textEl) textEl.textContent = iosText;
+        if (installBtn) installBtn.hidden = true;
+      } else {
+        if (textEl) textEl.textContent = installText;
+        if (installBtn) installBtn.hidden = false;
+      }
+      banner.removeAttribute("hidden");
+      document.body.classList.add("has-pwa-banner");
+      return true;
+    }
+    function hide() {
+      shown = false;
+      banner.setAttribute("hidden", "");
+      document.body.classList.remove("has-pwa-banner");
+    }
+
+    window.addEventListener("beforeinstallprompt", function (ev) {
+      ev.preventDefault();
+      deferred = ev;
+      show("install");
+    });
+    if (inApp) {
+      window.setTimeout(function () {
+        if (show("inapp")) GA4.track("pwa_inapp_notice_shown", { surface: "banner", app_browser: inApp });
+      }, 1200);
+    } else if (isSafari) window.setTimeout(function () { show("ios"); }, 1200);
+    window.addEventListener("appinstalled", function () {
+      GA4.track("pwa_installed", { surface: "banner" });
+      hide();
+      try { window.localStorage.setItem(DISMISS_KEY, String(Date.now())); } catch (e) {}
+    });
+    if (installBtn) {
+      installBtn.addEventListener("click", function () {
+        GA4.track("pwa_install_prompt_click", { surface: "banner" });
+        if (!deferred) return;
+        var p = deferred;
+        deferred = null;
+        try {
+          p.prompt();
+          if (p.userChoice && p.userChoice.then) {
+            p.userChoice.then(function (choice) {
+              if (choice && choice.outcome === "accepted") hide();
+            });
+          }
+        } catch (e) {}
+      });
+    }
+    if (closeBtn) {
+      closeBtn.addEventListener("click", function () {
+        closed = true;
+        try { window.localStorage.setItem(DISMISS_KEY, String(Date.now())); } catch (e) {}
+        hide();
+      });
+    }
+  })();
 
   fetch(DATA_URL)
     .then(function (r) { return r.json(); })

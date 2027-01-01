@@ -1,0 +1,517 @@
+{
+ "meta": {
+  "service_name": "Unit Price Note",
+  "subtitle": "Compare the price per unit — per tablet, per 100 g, per sheet — before you buy.",
+  "region": "Southeast Asia (SG · MY · PH · ID · TH)",
+  "updated_at": "2027-01-01T23:40:00+09:00",
+  "updated_label": "2027-01-01 23:25 KST",
+  "pr_notice": "Ad / Affiliate disclosure: Unit Price Note is a comparison page that plans to carry ads and affiliate links (PR).",
+  "widget_title": "PR · Official search widget: coming soon",
+  "widget_sub": "For now, press “Copy name to search” on any item and paste the name into iHerb or AliExpress search.",
+  "widget_disclosure": "We have not joined any affiliate programme yet. Affiliate links coming soon — no shopping links are live on this page.",
+  "affiliate_status": "Affiliate links coming soon",
+  "affiliate_note": "Affiliate links coming soon. We are not an affiliate of iHerb or AliExpress yet, so there are no shopping links here. The links under “Details” point to the public pages where we read the prices (iHerb product pages, AliExpress search results).",
+  "disclosure": "Ad / Affiliate disclosure: Unit Price Note is reader-supported. We plan to earn a commission from qualifying purchases through affiliate programmes (iHerb, AliExpress Portals) and from display ads. How we rank is not for sale: an item is shown as cheaper only when the unit price we recorded was lower. Affiliate links coming soon.",
+  "price_rule": "How the unit price is worked out: listed item price ÷ pack size (per tablet or capsule, per 100 g or 100 ml, per 10 ml, per sheet, per brush, per ball, per lid). Shipping is not included — iHerb shows free shipping over US$25 and AliExpress shipping and thresholds vary by destination, so delivery is shown separately at checkout. Local-currency figures are indicative conversions of the USD price at mid-market rates on 2027-01-01; your card is charged in the store's currency.",
+  "basis_rule": "What is compared: one confirmed listing from each store for the same item. When both stores sell the same brand we match the brand; when the brands differ, the comparison is on the labelled amount only (for example 1,000 mg of vitamin C per capsule) and the Details say so. Items confirmed on one store only are marked “iHerb only” or “AliExpress only” and are never counted as cheaper.",
+  "disclaimer": "Prices were read on 2027-01-01 (KST) and are a snapshot. Prices, pack sizes, promotions and stock change often. Check the store page before you buy. This page shows which listing was cheaper per unit at the time we checked; it does not promise that a price is the lowest anywhere.",
+  "sources": "Where the prices come from: iHerb product and search pages (iherb.com, USD) and AliExpress search results (aliexpress.com, USD), read on 2027-01-01 KST. Exchange rates: exchangerate-api.com mid-market rates, 2027-01-01.",
+  "image_notice": "Product images are illustrations made for this page. They are not photos of the listings, and brands or packaging may differ.",
+  "footer_note": "This page is published in English for shoppers in Southeast Asia. It is not affiliated with or endorsed by iHerb, AliExpress or any brand named here.",
+  "lang": "en",
+  "dir": "ltr"
+ },
+ "ui": {
+  "updated_prefix": "Prices checked",
+  "lang_switch": null,
+  "currency_label": "Show local prices in",
+  "cat_label": "Filter by category",
+  "best_title": "Biggest per-unit savings",
+  "best_em": "Top 3",
+  "best_hint": "Tap to jump to the item",
+  "stat_all": "All",
+  "stat_iherb": "iHerb cheaper",
+  "stat_ali": "AliExpress cheaper",
+  "stat_single": "One store only",
+  "sort_label": "Sort",
+  "sort_save": "Biggest saving per unit",
+  "sort_pct": "Biggest saving %",
+  "sort_cat": "By category",
+  "badge_iherb": "iHerb cheaper",
+  "badge_ali": "AliExpress cheaper",
+  "badge_same": "Same unit price",
+  "badge_ih_only": "iHerb only",
+  "badge_ae_only": "AliExpress only",
+  "saved_per": "saved",
+  "pack_label": "pack",
+  "copy_btn": "Copy name to search",
+  "detail_open": "Details ▾",
+  "detail_close": "Close ▴",
+  "detail_per": "per unit",
+  "detail_pack": "Pack",
+  "detail_price": "Price",
+  "detail_checked": "Checked",
+  "detail_other": "Other store",
+  "detail_none": "No matching price at the other store — see note below.",
+  "detail_view_ih": "View on iHerb ↗",
+  "detail_view_ae": "View on AliExpress ↗",
+  "detail_soon": "Link coming soon",
+  "detail_basis": "What is compared",
+  "detail_rule": "Unit price rule",
+  "detail_warn": "Price note",
+  "toast_copied": "Name copied. Paste it into iHerb or AliExpress search.",
+  "toast_fail": "Copy didn’t work — type this name into the store search:",
+  "toast_soon": "Shopping links aren’t live yet. Affiliate links coming soon.",
+  "micro_checked": "Price snapshot",
+  "micro_local": "approx.",
+  "local_note": "≈ local amounts are indicative, converted from USD at mid-market rates on 2027-01-01.",
+  "unit_price_word": "per unit",
+  "approx_prefix": "≈",
+  "not_counted": "Not counted as cheaper (one store only)",
+  "compare_line": "Both stores confirmed"
+ },
+ "categories": [
+  {
+   "id": "all",
+   "label": "All"
+  },
+  {
+   "id": "vitamins",
+   "label": "Vitamins & Supplements"
+  },
+  {
+   "id": "skincare",
+   "label": "Skincare & Daily"
+  },
+  {
+   "id": "home",
+   "label": "Household & Gadgets"
+  }
+ ],
+ "fx": {
+  "base": "USD",
+  "date": "2027-01-01",
+  "source": "exchangerate-api.com (mid-market rates, updated 2027-01-01 00:02 UTC)",
+  "rates": {
+   "USD": 1,
+   "SGD": 1.30322,
+   "MYR": 4.179677,
+   "PHP": 64.326339,
+   "IDR": 18496.743987,
+   "THB": 34.070506,
+   "VND": 26007.244699
+  },
+  "currencies": [
+   {
+    "code": "USD",
+    "label": "US$ (USD)",
+    "sym": "$",
+    "dec": 2
+   },
+   {
+    "code": "SGD",
+    "label": "S$ (Singapore)",
+    "sym": "S$",
+    "dec": 2
+   },
+   {
+    "code": "MYR",
+    "label": "RM (Malaysia)",
+    "sym": "RM",
+    "dec": 2
+   },
+   {
+    "code": "PHP",
+    "label": "₱ (Philippines)",
+    "sym": "₱",
+    "dec": 1
+   },
+   {
+    "code": "IDR",
+    "label": "Rp (Indonesia)",
+    "sym": "Rp",
+    "dec": 0
+   },
+   {
+    "code": "THB",
+    "label": "฿ (Thailand)",
+    "sym": "฿",
+    "dec": 0
+   },
+   {
+    "code": "VND",
+    "label": "₫ (Vietnam)",
+    "sym": "₫",
+    "dec": 0
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "vitamin-c-1000",
+   "category": "vitamins",
+   "image": "images/vitamin-c.webp",
+   "title": "Vitamin C, 1,000 mg (per tablet)",
+   "short": "Vitamin C 1,000 mg",
+   "unit_label": "per tablet / capsule",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "Plain vitamin C, 1,000 mg per tablet or capsule. The iHerb pick is Nature's Bounty (a US brand); the AliExpress pick is a different brand, so the match is on the labelled 1,000 mg of vitamin C per capsule — not on the brand. Supplements are not medicines; check with a pharmacist what suits you.",
+   "offers": {
+    "iherb": {
+     "name": "Nature's Bounty, Vitamin C, 1,000 mg, 100 Caplets",
+     "pack": "100 caplets",
+     "amount": 100,
+     "price_usd": 12.03,
+     "url": "https://www.iherb.com/pr/nature-s-bounty-vitamin-c-1-000-mg-100-caplets/67786",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "iHerb listed US$12.03 in stock, showing $0.12 per serving (1 caplet). Subscribe-and-save price ($11.43) and cart offers are not used."
+    },
+    "aliexpress": {
+     "name": "Vitamin C 1000 Mg – with Citrus, Rosehip, Immune Support, Collagen Production, Skin Health, Antioxidant, 120 Capsules",
+     "pack": "120 capsules",
+     "amount": 120,
+     "price_usd": 6.51,
+     "url": "https://www.aliexpress.com/item/3256809177738961.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-vitamin-c-1000mg-capsules.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-01; 187 sold, 4.5★. AliExpress listings often have several options — check that the option you pick is the 120-capsule one."
+    }
+   }
+  },
+  {
+   "id": "vitamin-d3-5000",
+   "category": "vitamins",
+   "image": "images/vitamin-d3.webp",
+   "title": "Vitamin D3, 5,000 IU (per softgel)",
+   "short": "Vitamin D3 5,000 IU",
+   "unit_label": "per softgel",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "Both listings state 5,000 IU (125 mcg) of vitamin D3 per softgel, so the softgels can be compared one for one. 5,000 IU is a high daily amount — it is not for everyone, so ask a doctor or pharmacist first.",
+   "offers": {
+    "iherb": {
+     "name": "NOW Foods, High Potency Vitamin D-3, 5,000 IU, 240 Softgels",
+     "pack": "240 softgels",
+     "amount": 240,
+     "price_usd": 10.85,
+     "url": "https://www.iherb.com/pr/now-foods-high-potency-vitamin-d-3-5-000-iu-240-softgels/22335",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "iHerb listed US$10.85 and showed $0.05 per serving (1 softgel). Subscription price not used."
+    },
+    "aliexpress": {
+     "name": "Vitamin D3 5,000 IU Softgels for Natural Bone, Immune, Muscle & Teeth Health Support with High Potency D3, Adults, 60 Softgels",
+     "pack": "60 softgels",
+     "amount": 60,
+     "price_usd": 9.69,
+     "url": "https://www.aliexpress.com/item/3256812958666766.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-vitamin-d3-2000-iu-softgels.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-01; 3 sold. A different brand from the iHerb pick — matched on 5,000 IU per softgel."
+    }
+   }
+  },
+  {
+   "id": "magnesium-glycinate",
+   "category": "vitamins",
+   "image": "images/magnesium.webp",
+   "title": "Magnesium Glycinate (per tablet / capsule)",
+   "short": "Magnesium Glycinate",
+   "unit_label": "per tablet / capsule",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "The labels do not match: NOW states 100 mg of elemental magnesium per tablet, while the AliExpress listing states 500 mg of magnesium glycinate per capsule without giving the elemental amount. They are compared per tablet / capsule only — check the elemental magnesium on the label before choosing.",
+   "offers": {
+    "iherb": {
+     "name": "NOW Foods, Magnesium Glycinate, 180 Tablets (100 mg per Tablet)",
+     "pack": "180 tablets",
+     "amount": 180,
+     "price_usd": 19.59,
+     "url": "https://www.iherb.com/pr/now-foods-magnesium-glycinate-180-tablets-100-mg-per-tablet/88819",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "iHerb listed US$19.59, showing $0.22 per serving (2 tablets). Best-seller badge on iHerb at check time."
+    },
+    "aliexpress": {
+     "name": "Chelated Magnesium Glycinate 500mg, Supports Muscle, Heart, and Nerve Health, Nutritional Supplement, 120 Capsules",
+     "pack": "120 capsules",
+     "amount": 120,
+     "price_usd": 8.85,
+     "url": "https://www.aliexpress.com/item/3256812212729234.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-magnesium-glycinate-capsules.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-01; 30 sold, 5★ (6 reviews)."
+    }
+   }
+  },
+  {
+   "id": "omega3-fish-oil",
+   "category": "vitamins",
+   "image": "images/omega3.webp",
+   "title": "Omega-3 Fish Oil, 1,000 mg (per softgel)",
+   "short": "Omega-3 Fish Oil 1,000 mg",
+   "unit_label": "per softgel",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "Both listings are fish oil, 1,000 mg per softgel, so they are compared one softgel for one. EPA/DHA amounts per softgel were not stated on the AliExpress card — check them on the label if that matters to you.",
+   "offers": {
+    "iherb": {
+     "name": "NOW Foods, Omega-3 Fish Oil, Molecularly Distilled, 1,000 mg, 200 Softgels",
+     "pack": "200 softgels",
+     "amount": 200,
+     "price_usd": 13.22,
+     "url": "https://www.iherb.com/pr/now-foods-omega-3-fish-oil-molecularly-distilled-1-000-mg-200-softgels/323",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "iHerb listed US$13.22, showing $0.13 per serving (2 softgels). Subscription price not used."
+    },
+    "aliexpress": {
+     "name": "Fish Oil 1000 Mg | Omega 3 + EPA & DHA | Brain Heart Joints Skin and Immune Support | 120 Count Non-GMO Softgels Supplements",
+     "pack": "120 softgels",
+     "amount": 120,
+     "price_usd": 8.85,
+     "url": "https://www.aliexpress.com/item/3256812047292551.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-omega-3-fish-oil-1000mg-softgels.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-01; 49 sold, 4.9★ (15 reviews)."
+    }
+   }
+  },
+  {
+   "id": "vaseline-healing-jelly",
+   "category": "skincare",
+   "image": "images/vaseline.webp",
+   "title": "Vaseline Healing Jelly Original (per 100 g / 100 ml)",
+   "short": "Vaseline Healing Jelly",
+   "unit_label": "per 100 g / 100 ml",
+   "unit_base": "weight",
+   "unit_size": 100,
+   "unit_note": "Same brand and product (Vaseline petroleum jelly), different pack sizes. The iHerb tub is labelled by weight (212 g) and the AliExpress listing by volume (100 ml); each is compared per 100 g or 100 ml as labelled. Petroleum jelly is close to water density, so the two figures are roughly like-for-like.",
+   "offers": {
+    "iherb": {
+     "name": "Vaseline, Healing Jelly Original, 7.5 oz (212 g)",
+     "pack": "212 g",
+     "amount": 212,
+     "price_usd": 5.64,
+     "url": "https://www.iherb.com/pr/vaseline-healing-jelly-original-7-5-oz-212-g/133530",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "iHerb listed US$5.64 and showed $0.75/oz. Subscription price not used."
+    },
+    "aliexpress": {
+     "name": "Vaseline 100% Pure Petroleum Jelly Original Skin Protectant 100ml",
+     "pack": "100 ml",
+     "amount": 100,
+     "price_usd": 9.65,
+     "url": "https://www.aliexpress.com/item/3256811870767910.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-vaseline-petroleum-jelly.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-01; 25 sold, 5★ (6 reviews)."
+    }
+   }
+  },
+  {
+   "id": "dove-beauty-bar",
+   "category": "skincare",
+   "image": "images/dove-soap.webp",
+   "title": "Dove Beauty Bar Sensitive (per 100 g)",
+   "short": "Dove Beauty Bar",
+   "unit_label": "per 100 g",
+   "unit_base": "weight",
+   "unit_size": 100,
+   "unit_note": "Same brand, same 106 g bar in the iHerb pack; the AliExpress listing is the 135 g sensitive white bar. Compared per 100 g of soap, so the different bar sizes do not matter. Check the variant name on the AliExpress options (the listing offers more than one scent).",
+   "offers": {
+    "iherb": {
+     "name": "Dove, Beauty Bar Soap, Sensitive, Fragrance Free, 4 Bars, 3.75 oz (106 g) Each",
+     "pack": "4 × 106 g",
+     "amount": 424,
+     "price_usd": 11.94,
+     "url": "https://www.iherb.com/pr/dove-beauty-bar-soap-sensitive-fragrance-free-4-bars-3-75-oz-106-g-each/92498",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "iHerb listed US$11.94 and showed $2.99 per bar ($0.75 per ounce). Subscription price not used."
+    },
+    "aliexpress": {
+     "name": "Dove Soap 135g x 10ea (Sensitive Bar White Bar)",
+     "pack": "10 × 135 g",
+     "amount": 1350,
+     "price_usd": 40.86,
+     "url": "https://www.aliexpress.com/item/3256809700843615.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-dove-beauty-bar-soap.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-01; a 10-bar pack. A cheaper 1-bar listing ($7.39) was also on the page but is a different option; the 10-bar pack is the one compared."
+    }
+   }
+  },
+  {
+   "id": "cosrx-snail-96",
+   "category": "skincare",
+   "image": "images/cosrx-essence.webp",
+   "title": "COSRX Advanced Snail 96 Mucin Power Essence, 100 ml",
+   "short": "COSRX Snail 96 Essence",
+   "unit_label": "per 10 ml",
+   "unit_base": "volume",
+   "unit_size": 10,
+   "unit_note": "iHerb only. Searching AliExpress for this essence on 2027-01-01 returned only unbranded 'snail 96' look-alike listings (for example SANLIVNA and OEING), not the COSRX product — so they are not treated as the same item and no AliExpress price is shown.",
+   "offers": {
+    "iherb": {
+     "name": "CosRx, Advanced Snail 96 Mucin Power Essence, 3.38 fl oz (100 ml)",
+     "pack": "100 ml",
+     "amount": 100,
+     "price_usd": 25.0,
+     "url": "https://www.iherb.com/pr/cosrx-advanced-snail-96-mucin-power-essence-3-38-fl-oz-100-ml/77208",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "iHerb listed US$25.00 and showed $7.40/fl oz."
+    }
+   }
+  },
+  {
+   "id": "boj-relief-sun",
+   "category": "skincare",
+   "image": "images/boj-sunscreen.webp",
+   "title": "Beauty of Joseon Relief Sun SPF50+ PA++++, 50 ml",
+   "short": "Beauty of Joseon Relief Sun",
+   "unit_label": "per 10 ml",
+   "unit_base": "volume",
+   "unit_size": 10,
+   "unit_note": "AliExpress only. On 2027-01-01 an iHerb search returned other Beauty of Joseon serums and creams but no Relief Sun sunscreen listing, so no iHerb price is shown. The AliExpress listing is the 50 ml Relief Sun tube from a Korea-based seller.",
+   "offers": {
+    "aliexpress": {
+     "name": "Beauty of Joseon – Relief Sun : Rice + Probiotic SPF50+ PA++++ – (50ml), Korean skin care",
+     "pack": "50 ml",
+     "amount": 50,
+     "price_usd": 15.3,
+     "url": "https://www.aliexpress.com/item/3256812119090231.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-beauty-of-joseon-relief-sun.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-01; 13 sold. Another search card showed a related listing at $4.33 with no size stated; it was not used."
+    }
+   }
+  },
+  {
+   "id": "bamboo-toothbrush",
+   "category": "home",
+   "image": "images/bamboo-toothbrush.webp",
+   "title": "Bamboo Toothbrushes (per brush)",
+   "short": "Bamboo Toothbrushes",
+   "unit_label": "per brush",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "Different brands and bristle types: iHerb's pack is charcoal-infused with soft bristles, and the AliExpress listing is a 10-piece bamboo charcoal toothbrush set. Compared per toothbrush only.",
+   "offers": {
+    "iherb": {
+     "name": "SmartLifeCo, Bamboo Toothbrushes, Charcoal Infused, 12 Pack",
+     "pack": "12 brushes",
+     "amount": 12,
+     "price_usd": 9.44,
+     "url": "https://www.iherb.com/pr/smartlifeco-bamboo-toothbrushes-charcoal-infused-12-pack/156424",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "iHerb listed US$9.44 and showed $0.79 per brush."
+    },
+    "aliexpress": {
+     "name": "10Pcs Health Low Carbon Environmental Protection Bamboo Charcoal Toothbrush",
+     "pack": "10 brushes",
+     "amount": 10,
+     "price_usd": 1.33,
+     "url": "https://www.aliexpress.com/item/3256809857952261.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-bamboo-toothbrush.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-01; 1K+ sold, 4.9★ (127 reviews)."
+    }
+   }
+  },
+  {
+   "id": "laundry-detergent-sheets",
+   "category": "home",
+   "image": "images/laundry-sheets.webp",
+   "title": "Laundry Detergent Sheets (per sheet)",
+   "short": "Laundry Detergent Sheets",
+   "unit_label": "per sheet",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "Both are concentrated detergent sheets used one sheet per wash. iHerb's are Ecos plant-powered, free & clear; the AliExpress listing is a 60-sheet pack of unbranded sheets. Compared per sheet; how many loads one sheet handles can differ by product.",
+   "offers": {
+    "iherb": {
+     "name": "Ecos, Plant Powered Laundry Detergent Sheets, Free & Clear, 50 Sheets",
+     "pack": "50 sheets",
+     "amount": 50,
+     "price_usd": 14.68,
+     "url": "https://www.iherb.com/pr/ecos-ecos-plant-powered-laundry-detergent-sheets-free-clear-50-sheets/145388",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "iHerb listed US$14.68 and showed $0.29 per sheet. Subscription price not used."
+    },
+    "aliexpress": {
+     "name": "Laundry Detergent Sheets Paper Strips 60pcs, Laundry Washing Sheets for Travel, Laundromat, Dorms, Camping, Natural",
+     "pack": "60 sheets",
+     "amount": 60,
+     "price_usd": 5.71,
+     "url": "https://www.aliexpress.com/item/3256809083811237.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-laundry-detergent-sheets.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-01; 120 sold, 4.7★ (19 reviews). The card named a 60-piece option."
+    }
+   }
+  },
+  {
+   "id": "wool-dryer-balls",
+   "category": "home",
+   "image": "images/wool-dryer-balls.webp",
+   "title": "Wool Dryer Balls (per ball)",
+   "short": "Wool Dryer Balls",
+   "unit_label": "per ball",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "Different brands: Molly's Suds (3 balls on iHerb) against an unbranded AliExpress set. The AliExpress card lists 6 pieces at $0.92 each, which is the option compared here — smaller options cost more per ball. Compared per ball only.",
+   "offers": {
+    "iherb": {
+     "name": "Molly's Suds, Wool Dryer Balls, 3 Balls",
+     "pack": "3 balls",
+     "amount": 3,
+     "price_usd": 15.0,
+     "url": "https://www.iherb.com/pr/molly-s-suds-wool-dryer-balls-3-balls/72600",
+     "search_url": null,
+     "checked_at": "2027-01-01 23:20 KST",
+     "note": "iHerb listed US$15.00 and showed $5.00 per ball. Subscription price not used."
+    },
+    "aliexpress": {
+     "name": "1/3/6/12pcs Wool Drying Balls Reusable For Clothes Softener Antistatic Home Washing Machine Supplies",
+     "pack": "6 balls",
+     "amount": 6,
+     "price_usd": 5.49,
+     "url": "https://www.aliexpress.com/item/3256810253125434.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-wool-dryer-balls.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "AliExpress search card, USD, 2027-01-01: $5.49 with a '6 pcs, $0.92/pc' label; 674 sold, 4.9★ (88 reviews)."
+    }
+   }
+  },
+  {
+   "id": "silicone-stretch-lids",
+   "category": "home",
+   "image": "images/silicone-lids.webp",
+   "title": "Silicone Stretch Lids, 6-piece set (per lid)",
+   "short": "Silicone Stretch Lids",
+   "unit_label": "per lid",
+   "unit_base": "count",
+   "unit_size": 1,
+   "unit_note": "AliExpress only. iHerb's household range had no comparable silicone stretch-lid listing when checked on 2027-01-01, so no iHerb price is shown. The AliExpress card is a 6-piece set of round stretch lids.",
+   "offers": {
+    "aliexpress": {
+     "name": "6Pcs Food Grade Silicone Preservation Cover Reusable Airtight Food Universal Dish Stretch Round Lids For Kitchen Accessories",
+     "pack": "6 lids",
+     "amount": 6,
+     "price_usd": 2.59,
+     "url": "https://www.aliexpress.com/item/3256813692171523.html",
+     "search_url": "https://www.aliexpress.com/w/wholesale-silicone-stretch-lids.html",
+     "checked_at": "2027-01-01 23:25 KST",
+     "note": "Price shown on the AliExpress search card in USD on 2027-01-01. A second 6-piece set on the same page was $3.69 (3 sold); the $2.59 set was used."
+    }
+   }
+  }
+ ]
+}

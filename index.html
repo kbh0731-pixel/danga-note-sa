@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#161f33">
+  <meta name="description" content="Unit Price Note compares iHerb and AliExpress by price per unit — per tablet, per 100 g, per sheet — for vitamins, daily skincare and household staples. Prices checked 2027-01-01 (KST); a snapshot, not a promise of the lowest price.">
+  <title>Unit Price Note — iHerb vs AliExpress, price per unit</title>
+  <link rel="canonical" href="https://kbh0731-pixel.github.io/danga-note-sa/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Unit Price Note">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Unit Price Note — iHerb vs AliExpress, price per unit">
+  <meta property="og:description" content="Compare the price per tablet, per 100 g, per sheet between iHerb and AliExpress for Southeast Asia. Prices checked 2027-01-01 (KST). Affiliate links coming soon.">
+  <meta property="og:url" content="https://kbh0731-pixel.github.io/danga-note-sa/">
+  <meta property="og:image" content="https://kbh0731-pixel.github.io/danga-note-sa/icons/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="topbar-row">
+      <a class="brand" href="#top" id="brand-link">
+        <span class="logo" aria-hidden="true">$</span>
+        <span class="brand-text">
+          <strong id="brand-name">Unit Price Note</strong>
+          <span class="tagline" id="brand-tagline">Price per unit, before you buy.</span>
+        </span>
+      </a>
+      <span class="updated" id="updated">…</span>
+    </div>
+    <nav class="chips" id="chips" role="tablist" aria-label="Category"></nav>
+  </header>
+
+  <div class="app" id="top">
+    <section class="pr-banner" id="pr-banner" aria-label="Ad and affiliate disclosure">
+      <span class="pr-mark" aria-hidden="true">PR</span>
+      <span class="pr-text" id="pr-notice"></span>
+    </section>
+
+    <!-- AdSense slot (reserved) — no ad script is loaded yet.
+         To switch it on later: remove the comment marks around the unit and script below,
+         then replace ca-pub-XXXXXXXXXXXXXXXX with your publisher ID.
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+         data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+
+    <section class="currency-bar" id="currency-bar" aria-label="Local currency">
+      <label class="currency-label" for="currency-select" id="currency-label">Show local prices in</label>
+      <select id="currency-select" class="currency-select"></select>
+    </section>
+
+    <section class="search-widget" id="search-widget" aria-label="Search helper">
+      <p class="widget-label"><span class="widget-dot" aria-hidden="true"></span><span id="widget-title"></span></p>
+      <div class="widget-frame">
+        <div class="widget-placeholder">
+          <p class="wp-sub" id="widget-sub"></p>
+        </div>
+      </div>
+      <p class="widget-disclosure" id="widget-disclosure"></p>
+    </section>
+
+    <main>
+      <section class="best" id="best" aria-label="Biggest per-unit savings"></section>
+      <section class="stats" id="stats" aria-live="polite"></section>
+      <div class="sortrow" id="sortrow" role="group" aria-label="Sort"></div>
+      <section class="list" id="cards" aria-live="polite"></section>
+      <!-- AdSense in-feed slot (reserved) — no ad script is loaded yet.
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+           data-ad-slot="0000000001" data-ad-format="fluid" data-ad-layout-key="-fb+5w+4e-db+86"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+
+      <p class="rule" id="rule"></p>
+      <p class="rule" id="basis-rule"></p>
+      <p class="rule local-note" id="local-note"></p>
+    </main>
+
+    <footer class="foot">
+      <p class="disclosure" id="disclosure"></p>
+      <p class="disclaimer" id="disclaimer"></p>
+      <p class="affiliate-note" id="affiliate-note"></p>
+      <p class="source" id="sources"></p>
+      <p class="image-notice" id="image-notice"></p>
+      <p class="footer-note" id="footer-note"></p>
+      <p class="copyright" id="copyright"></p>
+    </footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

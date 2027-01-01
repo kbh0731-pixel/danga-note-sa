@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kbh0731-pixel.github.io/danga-note-sa/sitemap.xml

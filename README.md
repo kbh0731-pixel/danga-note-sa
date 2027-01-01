@@ -107,7 +107,7 @@ LD_LIBRARY_PATH="/workspace/.pw_libs/usr/lib/x86_64-linux-gnu:/workspace/.pw_lib
 PLAYWRIGHT_BROWSERS_PATH=/workspace/.pw_browsers python3 preview_sea_ar.py sea
 ```
 
-Result: 12 items, 3 best cards, 12/12 images loaded, 0 console errors, 0 failed requests, 0 horizontal overflow (`scrollWidth == clientWidth == 390`), no banned wording, "Affiliate links coming soon" present, 2027-01-01 present.
+Result (live check 2027-01-02, 390×844, `verify_20items.py sea https://kbh0731-pixel.github.io/danga-note-sa/`): 20 items, 3 best cards, 20/20 images loaded, 0 console errors, 0 failed requests, 0 responses ≥ 400, 0 horizontal overflow (`scrollWidth == clientWidth == 390`), nothing escapes the cards, calculator fills/compares/resets, service worker cache `unit-price-note-sea-v3`.
 
 ## Next steps (not done here)
 

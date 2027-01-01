@@ -25,6 +25,12 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .foot .legal-links { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; margin: 8px 0 2px; font-size: 10.5px; }
+    .foot .legal-links a { color: var(--muted); font-weight: 700; text-decoration: none; padding: 2px 0; }
+    .foot .legal-links a:hover { color: var(--navy); text-decoration: underline; }
+    .foot .legal-links .sep { color: var(--faint); }
+  </style>
 </head>
 <body>
   <header class="topbar" id="topbar">
@@ -95,6 +101,9 @@
       <p class="image-notice" id="image-notice"></p>
       <p class="footer-note" id="footer-note"></p>
       <p class="copyright" id="copyright"></p>
+      <nav class="legal-links" aria-label="Site information">
+        <a href="about.html">About</a><span class="sep" aria-hidden="true">·</span><a href="privacy.html">Privacy Policy</a>
+      </nav>
     </footer>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
